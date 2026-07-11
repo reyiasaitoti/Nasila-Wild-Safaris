@@ -1,0 +1,1724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nasila Wild Safaris | Luxury Safari & Accommodation in Maasai Mara, Kenya</title>
+<meta name="description" content="Experience the wild heart of the Maasai Mara at Nasila Wild Safaris. Luxury tented accommodation, Big Five game drives, and authentic cultural experiences in Kenya's greatest wildlife reserve.">
+<meta property="og:title" content="Nasila Wild Safaris | Maasai Mara, Kenya">
+<meta property="og:description" content="Luxury safari camp on the edge of the Maasai Mara. Book your unforgettable Kenya safari experience.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --gold: #C9A96E;
+    --gold-light: #E8D5A3;
+    --gold-dark: #8B6C3E;
+    --earth: #2C1F0E;
+    --earth-mid: #4A3520;
+    --earth-light: #7A5C3A;
+    --cream: #F5EFE0;
+    --cream-mid: #EAE0C8;
+    --sage: #6B7C5C;
+    --sage-light: #A3B08A;
+    --dust: #D4C4A0;
+    --white: #FDFAF4;
+    --text-dark: #1A1208;
+    --text-mid: #4A3A20;
+    --text-muted: #8A7A5A;
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Jost', sans-serif;
+    --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font-sans);
+    background: var(--earth);
+    color: var(--cream);
+    overflow-x: hidden;
+    font-weight: 300;
+  }
+
+  /* ─── NAV ─── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 1.5rem 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: background var(--transition), padding var(--transition);
+  }
+  nav.scrolled {
+    background: rgba(28,18,8,0.97);
+    padding: 1rem 4rem;
+    border-bottom: 1px solid rgba(201,169,110,0.2);
+  }
+  .nav-logo {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: var(--gold-light);
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    line-height: 1.1;
+  }
+  .nav-logo span {
+    display: block;
+    font-size: 0.65rem;
+    font-family: var(--font-sans);
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--dust);
+    font-weight: 300;
+    margin-top: 2px;
+  }
+  .nav-links {
+    display: flex;
+    gap: 2.5rem;
+    list-style: none;
+  }
+  .nav-links a {
+    color: var(--cream-mid);
+    text-decoration: none;
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    font-weight: 400;
+    transition: color var(--transition);
+    position: relative;
+  }
+  .nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px; left: 0; right: 0;
+    height: 1px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transition: transform var(--transition);
+    transform-origin: left;
+  }
+  .nav-links a:hover { color: var(--gold-light); }
+  .nav-links a:hover::after { transform: scaleX(1); }
+  .nav-cta {
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+    padding: 0.6rem 1.5rem;
+    font-family: var(--font-sans);
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all var(--transition);
+    text-decoration: none;
+  }
+  .nav-cta:hover {
+    background: var(--gold);
+    color: var(--earth);
+  }
+
+  /* ─── HERO ─── */
+  #hero {
+    height: 100vh;
+    min-height: 700px;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: 8vh;
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(to bottom, rgba(28,18,8,0.3) 0%, rgba(28,18,8,0.1) 40%, rgba(28,18,8,0.7) 100%),
+      url('https://images.unsplash.com/photo-1547970810-dc1eac37d174?w=1800&q=80') center/cover no-repeat;
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 0 4rem;
+    max-width: 780px;
+  }
+  .hero-eyebrow {
+    font-family: var(--font-sans);
+    font-size: 0.7rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    display: inline-block;
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+  }
+  .hero-title {
+    font-family: var(--font-serif);
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    font-weight: 300;
+    line-height: 1.05;
+    color: var(--white);
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.02em;
+  }
+  .hero-title em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+  .hero-sub {
+    font-size: 1rem;
+    color: var(--cream-mid);
+    font-weight: 300;
+    line-height: 1.7;
+    max-width: 480px;
+    margin-bottom: 2.5rem;
+    letter-spacing: 0.03em;
+  }
+  .hero-buttons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .btn-primary {
+    background: var(--gold);
+    color: var(--earth);
+    padding: 1rem 2.5rem;
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: all var(--transition);
+    text-decoration: none;
+    display: inline-block;
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); }
+  .btn-outline {
+    background: transparent;
+    color: var(--cream);
+    padding: 1rem 2.5rem;
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    font-weight: 400;
+    border: 1px solid rgba(245,239,224,0.5);
+    cursor: pointer;
+    transition: all var(--transition);
+    text-decoration: none;
+    display: inline-block;
+  }
+  .btn-outline:hover {
+    border-color: var(--cream);
+    background: rgba(245,239,224,0.1);
+    transform: translateY(-2px);
+  }
+  .hero-scroll {
+    position: absolute;
+    bottom: 3rem;
+    right: 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    z-index: 2;
+    animation: float 2.5s ease-in-out infinite;
+  }
+  .hero-scroll span {
+    font-size: 0.6rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--dust);
+    writing-mode: vertical-lr;
+  }
+  .scroll-line {
+    width: 1px;
+    height: 60px;
+    background: linear-gradient(to bottom, var(--gold), transparent);
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(8px); }
+  }
+
+  /* ─── SECTION COMMON ─── */
+  section { padding: 7rem 4rem; }
+
+  .section-tag {
+    font-size: 0.65rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .section-tag::before {
+    content: '';
+    display: inline-block;
+    width: 30px;
+    height: 1px;
+    background: var(--gold);
+  }
+  .section-title {
+    font-family: var(--font-serif);
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    font-weight: 300;
+    line-height: 1.15;
+    color: var(--cream);
+    margin-bottom: 1.5rem;
+  }
+  .section-title em { font-style: italic; color: var(--gold-light); }
+  .section-body {
+    font-size: 0.95rem;
+    line-height: 1.9;
+    color: var(--dust);
+    max-width: 600px;
+    font-weight: 300;
+  }
+  .divider {
+    width: 60px;
+    height: 1px;
+    background: var(--gold);
+    margin: 2rem 0;
+  }
+
+  /* ─── ABOUT ─── */
+  #about {
+    background: var(--earth-mid);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+  .about-images {
+    position: relative;
+    height: 550px;
+  }
+  .about-img-main {
+    position: absolute;
+    top: 0; left: 0;
+    width: 78%;
+    height: 75%;
+    object-fit: cover;
+  }
+  .about-img-accent {
+    position: absolute;
+    bottom: 0; right: 0;
+    width: 55%;
+    height: 50%;
+    object-fit: cover;
+    border: 6px solid var(--earth-mid);
+  }
+  .about-img-main, .about-img-accent { background: var(--earth-light); }
+  .img-placeholder {
+    width: 100%; height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--earth-light), var(--earth));
+    color: var(--dust);
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 1rem;
+  }
+  .about-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+  .stat-box {
+    border-top: 1px solid rgba(201,169,110,0.3);
+    padding-top: 1rem;
+  }
+  .stat-num {
+    font-family: var(--font-serif);
+    font-size: 2.5rem;
+    font-weight: 300;
+    color: var(--gold-light);
+    line-height: 1;
+  }
+  .stat-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-top: 0.4rem;
+  }
+
+  /* ─── EXPERIENCES ─── */
+  #experiences {
+    background: var(--earth);
+  }
+  .exp-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: end;
+    margin-bottom: 4rem;
+  }
+  .exp-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5px;
+  }
+  .exp-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    height: 420px;
+  }
+  .exp-card:first-child {
+    grid-row: span 2;
+    height: 100%;
+  }
+  .exp-card-bg {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    display: block;
+    background: var(--earth-light);
+  }
+  .exp-card:hover .exp-card-bg { transform: scale(1.06); }
+  .exp-card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(28,18,8,0.92) 0%, rgba(28,18,8,0.1) 60%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 2rem 1.8rem;
+    transition: background var(--transition);
+  }
+  .exp-card:hover .exp-card-overlay {
+    background: linear-gradient(to top, rgba(28,18,8,0.96) 0%, rgba(28,18,8,0.3) 50%);
+  }
+  .exp-icon {
+    width: 36px; height: 36px;
+    margin-bottom: 1rem;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all var(--transition);
+  }
+  .exp-card:hover .exp-icon { opacity: 1; transform: translateY(0); }
+  .exp-tag-small {
+    font-size: 0.6rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+  }
+  .exp-card-title {
+    font-family: var(--font-serif);
+    font-size: 1.6rem;
+    font-weight: 300;
+    color: var(--white);
+    margin-bottom: 0.5rem;
+    line-height: 1.2;
+  }
+  .exp-card-desc {
+    font-size: 0.8rem;
+    color: var(--cream-mid);
+    line-height: 1.6;
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: all var(--transition);
+  }
+  .exp-card:hover .exp-card-desc { opacity: 1; max-height: 100px; }
+
+  /* ─── PACKAGES ─── */
+  #packages {
+    background: var(--cream);
+    color: var(--earth);
+  }
+  #packages .section-tag { color: var(--gold-dark); }
+  #packages .section-tag::before { background: var(--gold-dark); }
+  #packages .section-title { color: var(--earth); }
+  #packages .section-body { color: var(--earth-light); }
+  .packages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    margin-top: 4rem;
+  }
+  .pkg-card {
+    background: var(--white);
+    padding: 3rem 2.5rem;
+    position: relative;
+    transition: transform var(--transition);
+    border-top: 3px solid transparent;
+  }
+  .pkg-card:hover { transform: translateY(-6px); }
+  .pkg-card.featured { border-top-color: var(--gold); }
+  .pkg-badge {
+    position: absolute;
+    top: 1.5rem; right: 1.5rem;
+    background: var(--gold);
+    color: var(--earth);
+    font-size: 0.55rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.8rem;
+    font-weight: 500;
+  }
+  .pkg-duration {
+    font-size: 0.65rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold-dark);
+    margin-bottom: 1rem;
+  }
+  .pkg-name {
+    font-family: var(--font-serif);
+    font-size: 1.9rem;
+    font-weight: 300;
+    color: var(--earth);
+    line-height: 1.2;
+    margin-bottom: 0.8rem;
+  }
+  .pkg-desc {
+    font-size: 0.85rem;
+    color: var(--earth-light);
+    line-height: 1.7;
+    margin-bottom: 2rem;
+    font-weight: 300;
+  }
+  .pkg-features {
+    list-style: none;
+    margin-bottom: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+  .pkg-features li {
+    font-size: 0.8rem;
+    color: var(--text-mid);
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    font-weight: 300;
+  }
+  .pkg-features li::before {
+    content: '';
+    width: 18px; height: 1px;
+    background: var(--gold);
+    flex-shrink: 0;
+  }
+  .pkg-price-row {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--cream-mid);
+  }
+  .pkg-from { font-size: 0.7rem; color: var(--text-muted); letter-spacing: 0.1em; }
+  .pkg-price {
+    font-family: var(--font-serif);
+    font-size: 2.2rem;
+    font-weight: 300;
+    color: var(--earth);
+  }
+  .pkg-per { font-size: 0.7rem; color: var(--text-muted); }
+  .btn-pkg {
+    display: block;
+    text-align: center;
+    padding: 0.9rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    font-weight: 500;
+    font-family: var(--font-sans);
+    text-decoration: none;
+    transition: all var(--transition);
+    cursor: pointer;
+    border: none;
+  }
+  .btn-pkg-outline {
+    border: 1px solid var(--earth-light);
+    color: var(--earth);
+    background: transparent;
+  }
+  .btn-pkg-outline:hover { background: var(--earth); color: var(--cream); }
+  .btn-pkg-filled {
+    background: var(--gold);
+    color: var(--earth);
+  }
+  .btn-pkg-filled:hover { background: var(--gold-dark); color: var(--cream); }
+
+  /* ─── ACCOMMODATION ─── */
+  #accommodation {
+    background: var(--earth-mid);
+  }
+  .accom-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+    margin-top: 4rem;
+  }
+  .accom-text { }
+  .tent-selector {
+    display: flex;
+    gap: 0;
+    margin: 2.5rem 0;
+    border: 1px solid rgba(201,169,110,0.3);
+    overflow: hidden;
+  }
+  .tent-btn {
+    flex: 1;
+    padding: 0.8rem;
+    background: transparent;
+    color: var(--dust);
+    border: none;
+    font-family: var(--font-sans);
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all var(--transition);
+    border-right: 1px solid rgba(201,169,110,0.3);
+  }
+  .tent-btn:last-child { border-right: none; }
+  .tent-btn.active {
+    background: var(--gold);
+    color: var(--earth);
+    font-weight: 500;
+  }
+  .tent-info { display: none; }
+  .tent-info.active { display: block; }
+  .tent-info h3 {
+    font-family: var(--font-serif);
+    font-size: 1.8rem;
+    font-weight: 300;
+    color: var(--cream);
+    margin-bottom: 0.8rem;
+  }
+  .tent-info p {
+    font-size: 0.85rem;
+    color: var(--dust);
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+  }
+  .tent-amenities {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem;
+  }
+  .amenity {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.75rem;
+    color: var(--cream-mid);
+  }
+  .amenity-dot {
+    width: 5px; height: 5px;
+    border-radius: 50%;
+    background: var(--gold);
+    flex-shrink: 0;
+  }
+  .accom-images {
+    position: relative;
+    height: 520px;
+  }
+  .accom-main-img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    background: var(--earth-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--dust);
+    font-family: var(--font-serif);
+    font-style: italic;
+  }
+
+  /* ─── GALLERY ─── */
+  #gallery {
+    background: var(--earth);
+    padding-top: 4rem; padding-bottom: 4rem;
+  }
+  .gallery-header {
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto auto;
+    gap: 3px;
+  }
+  .gallery-item {
+    overflow: hidden;
+    cursor: pointer;
+    position: relative;
+  }
+  .gallery-item:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+  .gallery-item:nth-child(5) { grid-column: span 2; }
+  .gallery-img {
+    width: 100%; height: 300px;
+    object-fit: cover;
+    display: block;
+    background: var(--earth-light);
+    transition: transform 0.5s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--dust);
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 0.9rem;
+  }
+  .gallery-item:nth-child(1) .gallery-img { height: 603px; }
+  .gallery-item:nth-child(5) .gallery-img { }
+  .gallery-item:hover .gallery-img { transform: scale(1.05); }
+  .gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(28,18,8,0);
+    transition: background var(--transition);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .gallery-item:hover .gallery-overlay { background: rgba(28,18,8,0.35); }
+
+  /* ─── TESTIMONIALS ─── */
+  #testimonials {
+    background: var(--cream);
+    color: var(--earth);
+    text-align: center;
+  }
+  #testimonials .section-tag { color: var(--gold-dark); justify-content: center; }
+  #testimonials .section-tag::before { display: none; }
+  #testimonials .section-title { color: var(--earth); text-align: center; }
+  .testimonials-wrap {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 4rem;
+  }
+  .testimonial-card {
+    background: var(--white);
+    padding: 2.5rem 2rem;
+    text-align: left;
+    position: relative;
+  }
+  .testimonial-card::before {
+    content: '\201C';
+    font-family: var(--font-serif);
+    font-size: 5rem;
+    color: var(--gold-light);
+    line-height: 0.5;
+    position: absolute;
+    top: 1.5rem; left: 1.5rem;
+    opacity: 0.4;
+  }
+  .testi-text {
+    font-family: var(--font-serif);
+    font-size: 1.05rem;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--earth-mid);
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    margin-top: 1.5rem;
+  }
+  .testi-author {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border-top: 1px solid var(--cream-mid);
+    padding-top: 1rem;
+  }
+  .testi-avatar {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    background: var(--cream-mid);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-serif);
+    font-size: 1.1rem;
+    color: var(--earth-mid);
+    flex-shrink: 0;
+  }
+  .testi-name {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--earth);
+  }
+  .testi-origin {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .star-row {
+    display: flex;
+    gap: 3px;
+    margin-bottom: 0.3rem;
+  }
+  .star { color: var(--gold-dark); font-size: 12px; }
+
+  /* ─── LOCATION ─── */
+  #location {
+    background: var(--earth-mid);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+  .location-map-container {
+    height: 480px;
+    background: linear-gradient(135deg, #2C4A1E, #1A3010);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .map-placeholder {
+    text-align: center;
+    color: var(--sage-light);
+  }
+  .map-placeholder svg { width: 60px; height: 60px; margin: 0 auto 1rem; display: block; }
+  .map-placeholder p { font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase; }
+  .location-details { }
+  .loc-item {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    align-items: flex-start;
+  }
+  .loc-icon {
+    width: 44px; height: 44px;
+    border: 1px solid rgba(201,169,110,0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--gold);
+    font-size: 1.2rem;
+  }
+  .loc-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.4rem;
+  }
+  .loc-value {
+    font-size: 0.9rem;
+    color: var(--cream);
+    line-height: 1.6;
+  }
+
+  /* ─── CONTACT / BOOKING ─── */
+  #booking {
+    background: var(--earth);
+    text-align: center;
+    padding: 8rem 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .booking-bg-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: 0.04;
+    background-image: repeating-linear-gradient(
+      45deg,
+      var(--gold) 0, var(--gold) 1px,
+      transparent 0, transparent 50%
+    );
+    background-size: 20px 20px;
+  }
+  .booking-content { position: relative; z-index: 1; max-width: 700px; margin: 0 auto; }
+  .booking-title {
+    font-family: var(--font-serif);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 300;
+    color: var(--cream);
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+  }
+  .booking-title em { font-style: italic; color: var(--gold-light); }
+  .booking-sub {
+    font-size: 0.9rem;
+    color: var(--dust);
+    line-height: 1.8;
+    margin-bottom: 3rem;
+    font-weight: 300;
+  }
+  .booking-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    text-align: left;
+    margin-bottom: 1.5rem;
+  }
+  .form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+  .form-field.full { grid-column: span 2; }
+  .form-field label {
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--dust);
+  }
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(201,169,110,0.25);
+    color: var(--cream);
+    padding: 0.85rem 1rem;
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    font-weight: 300;
+    outline: none;
+    transition: border-color var(--transition);
+    width: 100%;
+    -webkit-appearance: none;
+  }
+  .form-field input:focus,
+  .form-field select:focus,
+  .form-field textarea:focus {
+    border-color: var(--gold);
+  }
+  .form-field select option { background: var(--earth); }
+  .form-field textarea { resize: vertical; min-height: 100px; }
+  .btn-book {
+    width: 100%;
+    background: var(--gold);
+    color: var(--earth);
+    padding: 1.1rem;
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: all var(--transition);
+    margin-top: 0.5rem;
+  }
+  .btn-book:hover { background: var(--gold-light); }
+  .booking-contacts {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-top: 3rem;
+    flex-wrap: wrap;
+  }
+  .bcontact {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+  .bcontact-icon {
+    width: 38px; height: 38px;
+    border: 1px solid rgba(201,169,110,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold);
+    font-size: 1rem;
+  }
+  .bcontact-label {
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+  .bcontact-value {
+    font-size: 0.85rem;
+    color: var(--cream);
+    margin-top: 1px;
+  }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: var(--text-dark);
+    padding: 4rem 4rem 2rem;
+  }
+  .footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 3rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid rgba(201,169,110,0.15);
+  }
+  .footer-logo {
+    font-family: var(--font-serif);
+    font-size: 1.6rem;
+    font-weight: 300;
+    color: var(--gold-light);
+    margin-bottom: 1rem;
+    letter-spacing: 0.05em;
+  }
+  .footer-desc {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+    max-width: 280px;
+    font-weight: 300;
+  }
+  .footer-heading {
+    font-size: 0.65rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+  }
+  .footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+  .footer-links a {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: color var(--transition);
+    font-weight: 300;
+  }
+  .footer-links a:hover { color: var(--gold-light); }
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  .footer-copy {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+  }
+  .footer-socials {
+    display: flex;
+    gap: 1rem;
+  }
+  .social-link {
+    width: 36px; height: 36px;
+    border: 1px solid rgba(201,169,110,0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--dust);
+    text-decoration: none;
+    font-size: 0.8rem;
+    transition: all var(--transition);
+  }
+  .social-link:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+    background: rgba(201,169,110,0.1);
+  }
+
+  /* ─── WHATSAPP FAB ─── */
+  .whatsapp-fab {
+    position: fixed;
+    bottom: 2rem; right: 2rem;
+    width: 56px; height: 56px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 200;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.35);
+    text-decoration: none;
+    transition: transform var(--transition);
+  }
+  .whatsapp-fab:hover { transform: scale(1.1); }
+  .whatsapp-fab svg { width: 28px; height: 28px; fill: white; }
+
+  /* ─── ANIMATIONS ─── */
+  .fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .fade-in.visible {
+    opacity: 1;
+    transform: none;
+  }
+  .fade-in-delay-1 { transition-delay: 0.1s; }
+  .fade-in-delay-2 { transition-delay: 0.2s; }
+  .fade-in-delay-3 { transition-delay: 0.3s; }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 1024px) {
+    nav { padding: 1.2rem 2rem; }
+    nav.scrolled { padding: 0.8rem 2rem; }
+    section { padding: 5rem 2rem; }
+    #about { grid-template-columns: 1fr; }
+    .about-images { height: 380px; }
+    .exp-grid { grid-template-columns: 1fr 1fr; }
+    .exp-card:first-child { grid-row: span 1; height: 420px; }
+    .packages-grid { grid-template-columns: 1fr; gap: 1rem; }
+    .accom-layout { grid-template-columns: 1fr; }
+    .footer-top { grid-template-columns: 1fr 1fr; }
+    #location { grid-template-columns: 1fr; }
+    .hero-content { padding: 0 2rem; }
+    #hero { padding-bottom: 5vh; }
+    .booking-form { grid-template-columns: 1fr; }
+    .form-field.full { grid-column: span 1; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; }
+    .gallery-item:nth-child(1) { grid-column: span 2; grid-row: span 1; }
+    .gallery-item:nth-child(1) .gallery-img { height: 300px; }
+    .gallery-item:nth-child(5) { grid-column: span 1; }
+    .testimonials-wrap { grid-template-columns: 1fr; }
+    .exp-header { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+    .hero-scroll { display: none; }
+  }
+
+  @media (max-width: 600px) {
+    nav { padding: 1rem 1.5rem; }
+    section { padding: 4rem 1.5rem; }
+    #hero, #booking { padding: 3rem 1.5rem; }
+    #location { padding: 4rem 1.5rem; gap: 3rem; }
+    .hero-title { font-size: 2.5rem; }
+    .booking-contacts { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
+    footer { padding: 3rem 1.5rem 2rem; }
+    .footer-top { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    Nasila Wild Safaris
+    <span>Maasai Mara · Kenya</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experiences">Experiences</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#accommodation">Accommodation</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#location">Location</a></li>
+  </ul>
+  <a href="#booking" class="nav-cta">Book Now</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Maasai Mara, Kenya</div>
+    <h1 class="hero-title">
+      Where the wild<br>
+      <em>calls you home</em>
+    </h1>
+    <p class="hero-sub">
+      An intimate camp on the fringes of Africa's greatest wildlife reserve. Wake to roaring lions, drift across golden plains, and return to candlelit luxury under a canvas of stars.
+    </p>
+    <div class="hero-buttons">
+      <a href="#packages" class="btn-primary">Explore Packages</a>
+      <a href="#experiences" class="btn-outline">Our Experiences</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-images fade-in">
+    <div class="about-img-main">
+      <div class="img-placeholder">
+        <img src="images/safari.jpeg" alt="Maasai Mara landscape at sunrise" style="width:100%;height:100%;object-fit:cover;" onerror="this.parentElement.innerHTML='<span style=\'font-style:italic;color:var(--dust);font-family:var(--font-serif)\'>Mara Savanna at Dawn</span>'">
+      </div>
+    </div>
+    <div class="about-img-accent">
+      <div class="img-placeholder">
+        <img src="images/single.jpeg" alt="Luxury tented camp" style="width:100%;height:100%;object-fit:cover;" onerror="this.parentElement.innerHTML='<span style=\'font-style:italic;color:var(--dust);font-family:var(--font-serif)\'>Tented Suite Interior</span>'">
+      </div>
+    </div>
+  </div>
+  <div class="fade-in fade-in-delay-1">
+    <div class="section-tag">Our Story</div>
+    <h2 class="section-title">Born from the <em>spirit of Mara</em></h2>
+    <div class="divider"></div>
+    <p class="section-body">
+      Nasila Wild Safaris was built on a simple belief: that the greatest luxury is unfiltered wilderness. Nestled along the Mara River corridor, our camp places you at the heart of the Great Migration's most dramatic chapters — close enough to feel the thunder of ten thousand wildebeest, yet wrapped in every comfort your spirit deserves.
+    </p>
+    <p class="section-body" style="margin-top: 1rem;">
+      Our team of expert Maasai guides carry generations of knowledge about this sacred land. Every game drive, every sunrise, every campfire story is shaped by deep ancestral connection to the Mara ecosystem.
+    </p>
+    <div class="about-stats">
+      <div class="stat-box fade-in fade-in-delay-1">
+        <div class="stat-num">12+</div>
+        <div class="stat-label">Years in the Mara</div>
+      </div>
+      <div class="stat-box fade-in fade-in-delay-2">
+        <div class="stat-num">Big 5</div>
+        <div class="stat-label">Wildlife Encounters</div>
+      </div>
+      <div class="stat-box fade-in fade-in-delay-2">
+        <div class="stat-num">4,200+</div>
+        <div class="stat-label">Guests Hosted</div>
+      </div>
+      <div class="stat-box fade-in fade-in-delay-3">
+        <div class="stat-num">16</div>
+        <div class="stat-label">Luxury Tented Suites</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCES -->
+<section id="experiences">
+  <div class="exp-header">
+    <div class="fade-in">
+      <div class="section-tag">What We Offer</div>
+      <h2 class="section-title">Crafted <em>experiences</em><br>for every sense</h2>
+    </div>
+    <div class="fade-in fade-in-delay-1">
+      <p class="section-body">
+        From the golden hour of a dawn game drive to the quiet magic of a bush dinner under the Milky Way — every moment at Mara Nasila is intentionally crafted.
+      </p>
+    </div>
+  </div>
+  <div class="exp-grid fade-in">
+    <div class="exp-card">
+      <div class="exp-card-bg" style="background: linear-gradient(135deg, #3D2B0A, #6B4E1F);">
+        <img src="images/lion.jpg" alt="Game drive" style="width:100%;height:100%;object-fit:cover;" onerror="this.style.display='none'">
+      </div>
+      <div class="exp-card-overlay">
+        <div class="exp-tag-small">Signature</div>
+        <div class="exp-card-title">Big Five<br>Game Drives</div>
+        <p class="exp-card-desc">Morning and evening drives into the reserve with expert Maasai naturalists. Witness lion prides, elephant herds, and the Great Migration up close.</p>
+      </div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-card-bg" style="background: linear-gradient(135deg, #1A3010, #2C5018);">
+        <img src="images/baloon.jpg" alt="Hot air balloon" style="width:100%;height:100%;object-fit:cover;" onerror="this.style.display='none'">
+      </div>
+      <div class="exp-card-overlay">
+        <div class="exp-tag-small">Premium</div>
+        <div class="exp-card-title">Balloon<br>Safari</div>
+        <p class="exp-card-desc">Drift silently over the Mara at sunrise. Champagne breakfast in the bush follows your hour above the savanna.</p>
+      </div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-card-bg" style="background: linear-gradient(135deg, #2A1A08, #5C3A18);">
+        <img src="images/amboselipark.jpg" alt="Cultural visit" style="width:100%;height:100%;object-fit:cover;" onerror="this.style.display='none'">
+      </div>
+      <div class="exp-card-overlay">
+        <div class="exp-tag-small">Cultural</div>
+        <div class="exp-card-title">Maasai Village<br>Visits</div>
+        <p class="exp-card-desc">Walk into a living manyatta with a community elder. Dance, craft, and connect with one of Africa's most iconic cultures.</p>
+      </div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-card-bg" style="background: linear-gradient(135deg, #0D1F28, #1E3D52);">
+        <img src="images/hero.jpg" alt="Night safari" style="width:100%;height:100%;object-fit:cover;" onerror="this.style.display='none'">
+      </div>
+      <div class="exp-card-overlay">
+        <div class="exp-tag-small">After Dark</div>
+        <div class="exp-card-title">Night<br>Game Drive</div>
+        <p class="exp-card-desc">Nocturnal predators come alive after sunset. Leopards, hyenas, and civets reveal a secret world invisible by day.</p>
+      </div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-card-bg" style="background: linear-gradient(135deg, #2B1508, #4A2C0E);">
+        <img src="images/hero1.jpeg" alt="Bush dinner" style="width:100%;height:100%;object-fit:cover;" onerror="this.style.display='none'">
+      </div>
+      <div class="exp-card-overlay">
+        <div class="exp-tag-small">Dining</div>
+        <div class="exp-card-title">Bush Dinner<br>Under Stars</div>
+        <p class="exp-card-desc">A private dining table set in the open savanna. Chef-prepared East African cuisine with Mara sunsets as your backdrop.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section id="packages">
+  <div class="fade-in" style="text-align: center; max-width: 600px; margin: 0 auto;">
+    <div class="section-tag" style="justify-content: center;">
+      <span>Safari Packages</span>
+    </div>
+    <h2 class="section-title" style="text-align:center;">Choose your <em>Mara story</em></h2>
+    <p class="section-body" style="margin: 0 auto; text-align: center; color: var(--earth-light);">
+      All packages include full board, game drives, and park fees. Airstrip transfers available from Wilson or JKIA Nairobi.
+    </p>
+  </div>
+  <div class="packages-grid fade-in">
+    <!-- Package 1 -->
+    <div class="pkg-card">
+      <div class="pkg-duration">3 Nights · 4 Days</div>
+      <h3 class="pkg-name">Mara<br>Discovery</h3>
+      <p class="pkg-desc">Your first taste of the wild. Perfect for first-time visitors seeking the essentials of a Mara safari.</p>
+      <ul class="pkg-features">
+        <li>3× Morning game drives</li>
+        <li>2× Evening game drives</li>
+        <li>Full board accommodation</li>
+        <li>Park & conservancy fees</li>
+        <li>Guided nature walk</li>
+        <li>Airport transfers</li>
+      </ul>
+      <div class="pkg-price-row">
+        <span class="pkg-from">From</span>
+        <span class="pkg-price">$980</span>
+        <span class="pkg-per">per person</span>
+      </div>
+      <button class="btn-pkg btn-pkg-outline" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">Enquire Now</button>
+    </div>
+    <!-- Package 2 -->
+    <div class="pkg-card featured">
+      <div class="pkg-badge">Most Popular</div>
+      <div class="pkg-duration">5 Nights · 6 Days</div>
+      <h3 class="pkg-name">Mara<br>Classic</h3>
+      <p class="pkg-desc">The definitive Mara experience. Time to track the Big Five, witness the river crossings, and breathe deep.</p>
+      <ul class="pkg-features">
+        <li>5× Morning game drives</li>
+        <li>4× Evening game drives</li>
+        <li>1× Night game drive</li>
+        <li>Maasai village cultural tour</li>
+        <li>Bush sundowner with drinks</li>
+        <li>Full board accommodation</li>
+        <li>All park & conservancy fees</li>
+        <li>Airport transfers (both ways)</li>
+      </ul>
+      <div class="pkg-price-row">
+        <span class="pkg-from">From</span>
+        <span class="pkg-price">$1,650</span>
+        <span class="pkg-per">per person</span>
+      </div>
+      <button class="btn-pkg btn-pkg-filled" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">Book This Package</button>
+    </div>
+    <!-- Package 3 -->
+    <div class="pkg-card">
+      <div class="pkg-duration">7 Nights · 8 Days</div>
+      <h3 class="pkg-name">Mara<br>Immersion</h3>
+      <p class="pkg-desc">A full week in the wild. Combines Mara Nasila with a bush walk trail and a private migration charter.</p>
+      <ul class="pkg-features">
+        <li>7× Twice-daily game drives</li>
+        <li>2× Night game drives</li>
+        <li>Hot air balloon safari</li>
+        <li>Private bush dinner</li>
+        <li>Maasai beading workshop</li>
+        <li>Spa treatment (60 min)</li>
+        <li>All inclusive full board</li>
+        <li>Private charter transfers</li>
+      </ul>
+      <div class="pkg-price-row">
+        <span class="pkg-from">From</span>
+        <span class="pkg-price">$2,800</span>
+        <span class="pkg-per">per person</span>
+      </div>
+      <button class="btn-pkg btn-pkg-outline" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">Enquire Now</button>
+    </div>
+  </div>
+  <p style="text-align:center; margin-top: 2rem; font-size: 0.75rem; color: var(--text-muted);">
+    Prices are per person sharing. Single supplement applies. Special rates for children under 12.
+  </p>
+</section>
+
+<!-- ACCOMMODATION -->
+<section id="accommodation">
+  <div class="section-tag fade-in">Accommodation</div>
+  <h2 class="section-title fade-in">Sleep in the <em>heart of wild</em></h2>
+  <div class="accom-layout">
+    <div class="accom-text fade-in">
+      <p class="section-body">
+        Our 16 tented suites are positioned to frame sweeping savanna views, with private decks overlooking the Mara plains. Each tent merges authentic bush character with luxurious comfort — handcrafted furniture, en-suite bathrooms with solar hot water, and the ever-present sound of the African night.
+      </p>
+      <div class="tent-selector">
+        <button class="tent-btn active" onclick="switchTent('deluxe', this)">Deluxe Tent</button>
+        <button class="tent-btn" onclick="switchTent('suite', this)">Bush Suite</button>
+        <button class="tent-btn" onclick="switchTent('family', this)">Family Tent</button>
+      </div>
+      <div id="tent-deluxe" class="tent-info active">
+        <h3>Deluxe Tented Room</h3>
+        <p>Spacious 45 sqm canvas suite with a raised hardwood deck, king bed with hand-stitched linens, and an outdoor clawfoot shower screened by fever tree branches.</p>
+        <div class="tent-amenities">
+          <div class="amenity"><div class="amenity-dot"></div>King-size bed</div>
+          <div class="amenity"><div class="amenity-dot"></div>En-suite bathroom</div>
+          <div class="amenity"><div class="amenity-dot"></div>Private viewing deck</div>
+          <div class="amenity"><div class="amenity-dot"></div>Solar hot water</div>
+          <div class="amenity"><div class="amenity-dot"></div>Ceiling fan & louvres</div>
+          <div class="amenity"><div class="amenity-dot"></div>In-room safe</div>
+        </div>
+      </div>
+      <div id="tent-suite" class="tent-info">
+        <h3>Luxury Bush Suite</h3>
+        <p>Our premier suites at 70 sqm, with a private lounge, outdoor bathtub on the deck overlooking the plains, and a personal butler service throughout your stay.</p>
+        <div class="tent-amenities">
+          <div class="amenity"><div class="amenity-dot"></div>King bed + sitting room</div>
+          <div class="amenity"><div class="amenity-dot"></div>Outdoor bathtub</div>
+          <div class="amenity"><div class="amenity-dot"></div>Private plunge pool</div>
+          <div class="amenity"><div class="amenity-dot"></div>Personal butler</div>
+          <div class="amenity"><div class="amenity-dot"></div>Minibar stocked daily</div>
+          <div class="amenity"><div class="amenity-dot"></div>Fire pit on deck</div>
+        </div>
+      </div>
+      <div id="tent-family" class="tent-info">
+        <h3>Family Tented Suite</h3>
+        <p>Two interconnected tents sleeping up to 2 adults and 2 children. Ideal for families exploring the Mara together — a shared living space and two private sleeping areas.</p>
+        <div class="tent-amenities">
+          <div class="amenity"><div class="amenity-dot"></div>Double + twin beds</div>
+          <div class="amenity"><div class="amenity-dot"></div>Shared family lounge</div>
+          <div class="amenity"><div class="amenity-dot"></div>2 en-suite bathrooms</div>
+          <div class="amenity"><div class="amenity-dot"></div>Child-safe deck</div>
+          <div class="amenity"><div class="amenity-dot"></div>Kids activity kit</div>
+          <div class="amenity"><div class="amenity-dot"></div>Cot available on request</div>
+        </div>
+      </div>
+    </div>
+    <div class="accom-images fade-in fade-in-delay-1">
+      <div class="accom-main-img">
+        <img src="images/campfire.jpeg" alt="Luxury tented accommodation" style="width:100%;height:100%;object-fit:cover;" onerror="this.outerHTML='<div style=\'width:100%;height:520px;display:flex;align-items:center;justify-content:center;background:var(--earth-light);font-family:var(--font-serif);font-style:italic;color:var(--dust)\'>Luxury Tented Suite</div>'">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="gallery-header fade-in">
+    <div class="section-tag" style="justify-content:center;">Gallery</div>
+    <h2 class="section-title" style="text-align:center;">The Mara through <em>our lens</em></h2>
+  </div>
+  <div class="gallery-grid fade-in">
+    <div class="gallery-item">
+      <div class="gallery-img">
+        <img src="images/sunset1.jpg" alt="Savanna sunrise" style="width:100%;height:100%;object-fit:cover;" onerror="this.outerHTML='Savanna Sunrise'">
+      </div>
+      <div class="gallery-overlay"></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-img">
+        <img src="images/luxurysafari.jpeg" alt="Lion pride" style="width:100%;height:100%;object-fit:cover;" onerror="this.outerHTML='Lion Pride'">
+      </div>
+      <div class="gallery-overlay"></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-img">
+        <img src="images/amboselipark.jpg" alt="Elephant herd" style="width:100%;height:100%;object-fit:cover;" onerror="this.outerHTML='Elephant Herd'">
+      </div>
+      <div class="gallery-overlay"></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-img">
+        <img src="images/maasaidance.jpg" alt="Maasai warrior" style="width:100%;height:100%;object-fit:cover;" onerror="this.outerHTML='Maasai Culture'">
+      </div>
+      <div class="gallery-overlay"></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-img">
+        <img src="images/wildbeest.jpg" alt="Wildebeest migration" style="width:100%;height:100%;object-fit:cover;" onerror="this.outerHTML='Great Migration'">
+      </div>
+      <div class="gallery-overlay"></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-img">
+        <img src="images/nakurupark.jpg" alt="Cheetah on safari" style="width:100%;height:100%;object-fit:cover;" onerror="this.outerHTML='Cheetah Sighting'">
+      </div>
+      <div class="gallery-overlay"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="section-tag">Guest Reviews</div>
+  <h2 class="section-title">Words from the <em>wild</em></h2>
+  <div class="testimonials-wrap fade-in">
+    <div class="testimonial-card">
+      <div class="star-row"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+      <p class="testi-text">"We saw a leopard on our very first morning. Our guide Isaac seemed to know exactly where every animal would be. The camp itself is breathtaking — waking up to the sound of hippos in the river is something I'll never forget."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">SB</div>
+        <div>
+          <div class="testi-name">Sophie & Ben Carter</div>
+          <div class="testi-origin">London, UK — October 2024</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="star-row"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+      <p class="testi-text">"The balloon safari at dawn changed my life. Watching a thousand wildebeest move below you in complete silence — it's indescribable. Nasila Wild Safaris organized everything flawlessly. Already planning our return."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">MK</div>
+        <div>
+          <div class="testi-name">Markus & Klara Hoffmann</div>
+          <div class="testi-origin">Munich, Germany — July 2024</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="star-row"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+      <p class="testi-text">"Brought our two kids (ages 8 and 11) and it was the best family decision we've made. The camp staff looked after them like family, and the junior ranger program kept them completely engaged. Genuinely magical."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">TF</div>
+        <div>
+          <div class="testi-name">The Fontaine Family</div>
+          <div class="testi-origin">Toronto, Canada — August 2024</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section id="location">
+  <div class="fade-in">
+    <div class="section-tag">Getting Here</div>
+    <h2 class="section-title">Find us in the <em>heart of Mara</em></h2>
+    <div class="divider"></div>
+    <p class="section-body" style="margin-bottom: 3rem;">
+      Nasila Wild Safaris is situated in the Mara Conservancy, bordering the Maasai Mara National Reserve — one of the most wildlife-rich corridors in Africa.
+    </p>
+    <div class="loc-item">
+      <div class="loc-icon">📍</div>
+      <div>
+        <div class="loc-label">Address</div>
+        <div class="loc-value">Nasila Wild Safaris, Maasai Mara Conservancy<br>Narok County, Kenya</div>
+      </div>
+    </div>
+    <div class="loc-item">
+      <div class="loc-icon">✈</div>
+      <div>
+        <div class="loc-label">By Air</div>
+        <div class="loc-value">45-min charter flight from Wilson Airport, Nairobi<br>Nearest airstrip: Keekorok / Mara North</div>
+      </div>
+    </div>
+    <div class="loc-item">
+      <div class="loc-icon">🚗</div>
+      <div>
+        <div class="loc-label">By Road</div>
+        <div class="loc-value">5–6 hrs drive from Nairobi via B3 highway<br>4WD recommended during rains (Apr–Jun, Oct–Nov)</div>
+      </div>
+    </div>
+    <div class="loc-item">
+      <div class="loc-icon">📞</div>
+      <div>
+        <div class="loc-label">Transfer Bookings</div>
+        <div class="loc-value">We coordinate all airport and airstrip transfers<br>for all packages. Enquire when booking.</div>
+      </div>
+    </div>
+  </div>
+  <div class="location-map-container fade-in fade-in-delay-1">
+    <div style="text-align:center; color: var(--sage-light); padding: 2rem;">
+      <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" style="width:60px;height:60px;display:block;margin:0 auto 1rem;" fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle cx="30" cy="25" r="12"/>
+        <circle cx="30" cy="25" r="4" fill="currentColor"/>
+        <path d="M30 37 C20 47 10 50 10 50 C20 50 30 60 30 60 C30 60 40 50 50 50 C50 50 40 47 30 37Z" fill="currentColor" opacity="0.4"/>
+        <path d="M18 18 L5 8 M42 18 L55 8 M30 13 L30 2" opacity="0.5"/>
+      </svg>
+      <p style="font-family: var(--font-serif); font-style: italic; font-size: 1.1rem; margin-bottom: 0.5rem; color: var(--cream);">Maasai Mara, Kenya</p>
+      <p style="font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 1.5rem;">1°30'S, 35°9'E</p>
+      <a href="https://maps.google.com/?q=Maasai+Mara+National+Reserve+Kenya" target="_blank" style="display: inline-block; border: 1px solid var(--gold); color: var(--gold-light); padding: 0.6rem 1.5rem; font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; text-decoration: none; transition: all 0.3s ease;" onmouseover="this.style.background='rgba(201,169,110,0.15)'" onmouseout="this.style.background='transparent'">
+        Open in Google Maps
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+  <div class="booking-bg-pattern"></div>
+  <div class="booking-content">
+    <div class="section-tag fade-in" style="justify-content:center;">Reserve Your Safari</div>
+    <h2 class="booking-title fade-in">Begin your <em>Mara journey</em></h2>
+    <p class="booking-sub fade-in">Fill in your details below and our safari concierge will get back to you within 24 hours with a personalised itinerary and quote.</p>
+    <div class="booking-form fade-in">
+      <div class="form-field">
+        <label for="fname">First Name</label>
+        <input type="text" id="fname" placeholder="e.g. James">
+      </div>
+      <div class="form-field">
+        <label for="lname">Last Name</label>
+        <input type="text" id="lname" placeholder="e.g. Wilson">
+      </div>
+      <div class="form-field">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="you@example.com">
+      </div>
+      <div class="form-field">
+        <label for="phone">Phone / WhatsApp</label>
+        <input type="tel" id="phone" placeholder="+1 234 567 8900">
+      </div>
+      <div class="form-field">
+        <label for="checkin">Arrival Date</label>
+        <input type="date" id="checkin">
+      </div>
+      <div class="form-field">
+        <label for="checkout">Departure Date</label>
+        <input type="date" id="checkout">
+      </div>
+      <div class="form-field">
+        <label for="guests">Number of Guests</label>
+        <select id="guests">
+          <option>1 Guest</option>
+          <option selected>2 Guests</option>
+          <option>3 Guests</option>
+          <option>4 Guests</option>
+          <option>5+ Guests</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label for="package">Package Interest</label>
+        <select id="package">
+          <option>Mara Discovery (3 Nights)</option>
+          <option>Mara Classic (5 Nights)</option>
+          <option>Mara Immersion (7 Nights)</option>
+          <option>Custom Package</option>
+        </select>
+      </div>
+      <div class="form-field full">
+        <label for="message">Special Requests or Questions</label>
+        <textarea id="message" placeholder="Tell us about dietary requirements, celebrations, accessibility needs, or anything that will help us plan your perfect safari..."></textarea>
+      </div>
+    </div>
+    <button class="btn-book fade-in" onclick="handleBooking()">Send Enquiry →</button>
+    <div class="booking-contacts fade-in">
+      <div class="bcontact">
+        <div class="bcontact-icon">📞</div>
+        <div>
+          <div class="bcontact-label">Call Us</div>
+          <div class="bcontact-value">+254795281593</div>
+        </div>
+      </div>
+      <div class="bcontact">
+        <div class="bcontact-icon">✉</div>
+        <div>
+          <div class="bcontact-label">Email</div>
+          <div class="bcontact-value">nasilawildsafaris@gmail.com</div>
+        </div>
+      </div>
+      <div class="bcontact">
+        <div class="bcontact-icon">💬</div>
+        <div>
+          <div class="bcontact-label">WhatsApp</div>
+          <div class="bcontact-value">+254795281593</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-logo">Nasila Wild Safaris</div>
+      <p class="footer-desc">An intimate luxury safari camp on the edge of the Maasai Mara National Reserve, Kenya. Owned and operated by local Maasai guides who know every inch of this extraordinary wilderness.</p>
+    </div>
+    <div>
+      <div class="footer-heading">Quick Links</div>
+      <ul class="footer-links">
+        <li><a href="#about">About the Camp</a></li>
+        <li><a href="#experiences">Experiences</a></li>
+        <li><a href="#packages">Safari Packages</a></li>
+        <li><a href="#accommodation">Accommodation</a></li>
+        <li><a href="#gallery">Photo Gallery</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">The Mara</div>
+      <ul class="footer-links">
+        <li><a href="#location">Getting Here</a></li>
+        <li><a href="#">The Great Migration</a></li>
+        <li><a href="#">Big Five Guide</a></li>
+        <li><a href="#">Maasai Culture</a></li>
+        <li><a href="#">Conservation</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Contact</div>
+      <ul class="footer-links">
+        <li><a href="tel:+254795281593">+254795281593</a></li>
+        <li><a href="mailto:nasilawildsafaris@gmail.com">nasilawildsafaris@gmail.com</a></li>
+        <li><a href="#">Narok County, Kenya</a></li>
+        <li><a href="#booking">Send an Enquiry</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025 Nasila Wild Safaris. All rights reserved. | Maasai Mara, Kenya</div>
+    <div class="footer-socials">
+      <a href="#" class="social-link" aria-label="Instagram">IG</a>
+      <a href="#" class="social-link" aria-label="Facebook">FB</a>
+      <a href="#" class="social-link" aria-label="TripAdvisor">TA</a>
+      <a href="#" class="social-link" aria-label="YouTube">YT</a>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FAB -->
+<a href="https://wa.me/254795281593" class="whatsapp-fab" target="_blank" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+    <path d="M16 2C8.268 2 2 8.268 2 16c0 2.428.638 4.796 1.844 6.878L2 30l7.406-1.82A13.937 13.937 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm7.32 19.14c-.31.868-1.814 1.663-2.488 1.768-.673.106-1.56.15-2.516-.158a22.9 22.9 0 01-2.276-.843c-4.006-1.73-6.62-5.79-6.82-6.056-.198-.264-1.62-2.154-1.62-4.11s1.026-2.914 1.39-3.314c.364-.4.792-.5 1.056-.5.264 0 .528.002.76.014.242.012.566-.092.886.676.33.79 1.122 2.728 1.22 2.924.098.198.164.43.032.694-.132.264-.198.43-.396.66-.198.23-.416.514-.594.69-.198.198-.404.41-.174.806.23.396 1.022 1.688 2.194 2.734 1.508 1.344 2.78 1.76 3.176 1.958.396.198.628.166.86-.1.23-.264.99-1.156 1.254-1.552.264-.396.528-.33.89-.198.364.132 2.31 1.09 2.706 1.288.396.198.66.296.76.462.098.166.098.958-.21 1.826z"/>
+  </svg>
+</a>
+
+<script>
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  const faders = document.querySelectorAll('.fade-in');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  faders.forEach(f => observer.observe(f));
+
+  function switchTent(type, btn) {
+    document.querySelectorAll('.tent-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tent-info').forEach(t => t.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('tent-' + type).classList.add('active');
+  }
+
+  function handleBooking() {
+    const name = document.getElementById('fname').value;
+    const email = document.getElementById('email').value;
+    if (!name || !email) {
+      alert('Please enter your name and email to submit the enquiry.');
+      return;
+    }
+    alert('Thank you, ' + name + '! Your enquiry has been received. Our safari concierge will contact you at ' + email + ' within 24 hours.');
+  }
+</script>
+</body>
+</html>
